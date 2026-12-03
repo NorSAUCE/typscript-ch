@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mis-actividades</title>
+  </head>
+  <body>
+    <h1>Mis Actividades</h1>
+    <form id="formActividad">
+        <input
+            type="text"
+            id="nombre"
+            placeholder="Nombre de la actividad"
+            required>
+
+        <input
+            type="number"
+            id="duracion"
+            placeholder="Duración en minutos"
+            min="1"
+            required>
+
+        <button type="submit">Guardar actividad</button>
+       <button id="btnLimpiar" type="button">
+  Borrar actividades
+</button>
+    </form>
+
+    <h2>Actividades registradas</h2>
+
+    <ul id="lista"></ul>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
